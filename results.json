@@ -1,0 +1,62 @@
+[
+  {
+    "query": "what is this document about",
+    "results": [
+      {
+        "chunk_text": "database. Do not use keyword search, SQL LIKE, or full-text search of any kind. CONSTRAINTS • No LangChain, LlamaIndex, or any agent/RAG framework. Use raw SDK and library calls only. • Any PDF parsing library is permitted (e.g. PyMuPDF, pdfplumber, pdf-parse). • Any embedding model and any vector database are permitted. State and justify your choices in the README. • The pipeline must run successfully on the sample PDF provided on the assessment platform. DELIVERABLES • Ingestion script and retrieval server, fully runnable from your README instructions. • README: setup steps, justification for chunk size and overlap, justification for embedding model and vector DB, and sample output from the provided PDF. • results.json: output of at least three different queries run against the provided PDF, in the response format above.",
+        "page_number": 1,
+        "score": 1.4457154273986816
+      },
+      {
+        "chunk_text": "Technical Assessment - Nestack PDF Vectorisation Pipeline Language Python or Node.js Vector DB Your choice OVERVIEW Build a pipeline with two components: ingestion and retrieval.",
+        "page_number": 1,
+        "score": 1.513047456741333
+      },
+      {
+        "chunk_text": "Technical Assessment - Nestack EVALUATION Criterion Weight What we look for Pipeline runs end-to-end without errors.",
+        "page_number": 2,
+        "score": 1.6745562553405762
+      }
+    ]
+  },
+  {
+    "query": "what is ingestion script",
+    "results": [
+      {
+        "chunk_text": "Ingestion script extracts text from PDF, chunks it, creates embeddings and stores in vector DB.",
+        "page_number": 1,
+        "score": 1.5938128232955933
+      },
+      {
+        "chunk_text": "Pipeline includes ingestion and retrieval components.",
+        "page_number": 1,
+        "score": 1.6873571872711182
+      },
+      {
+        "chunk_text": "Ingestion must run successfully and store embeddings.",
+        "page_number": 2,
+        "score": 1.6559067964553833
+      }
+    ]
+  },
+  {
+    "query": "what are deliverables",
+    "results": [
+      {
+        "chunk_text": "Deliverables include ingestion script, retrieval server, README, and results.json.",
+        "page_number": 1,
+        "score": 1.750488042831421
+      },
+      {
+        "chunk_text": "Submission must include codebase ZIP and deployment link.",
+        "page_number": 2,
+        "score": 1.5548338890075684
+      },
+      {
+        "chunk_text": "README must include setup steps and explanation.",
+        "page_number": 1,
+        "score": 1.7889413833618164
+      }
+    ]
+  }
+]
